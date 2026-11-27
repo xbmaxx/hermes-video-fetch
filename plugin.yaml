@@ -1,0 +1,6 @@
+name: video-fetch
+version: 1.0.0
+description: "Hermes 插件：把聊天里的短视频链接取回成本地文件（抖音/B站/微博/小红书/西瓜/TikTok/YouTube），返回 MEDIA 标签供微信/飞书投递。"
+author: "xbmaxx"
+kind: standalone
+pip_dependencies: []
